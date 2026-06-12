@@ -1,0 +1,16 @@
+student_id,name,gender,department,semester,city,attendance,marks,,
+1,Diya,Female,BCA,5,Bangalore,90,85,,79.73333333
+2,Arjun,Male,BCom,3,Mysore,80,70,,95
+3,Neha,Female,BCA,5,Bangalore,95,92,,60
+4,Rahul,Male,BBA,4,Chennai,75,65,,15
+5,Ananya,Female,BCA,6,Kochi,88,78,,
+6,Kiran,Male,BCom,5,Mysore,92,89,,
+7,Sneha,Female,BBA,4,Bangalore,85,80,,
+8,Vivek,Male,BCA,3,Chennai,70,60,,
+9,Priya,Female,BCom,5,Kochi,98,95,,
+10,Rohan,Male,BBA,6,Bangalore,82,72,,
+11,Akhil,Male,BCA,5,Kochi,84,76,,
+12,Meera,Female,BCom,4,Chennai,91,88,,
+13,Varun,Male,BBA,3,Mysore,78,69,,
+14,Asha,Female,BCA,6,Bangalore,96,94,,
+15,Nikhil,Male,BCom,5,Kochi,87,83,,
