@@ -67,6 +67,11 @@ This project analyzes student academic performance using SQL, Excel, and Power B
 \- Priya was the highest-scoring student.
 
 
+Dashboard Screenshot:
+<img width="1918" height="1011" alt="dashboard" src="https://github.com/user-attachments/assets/766b6958-aa86-4c1e-b9a2-768762461daa" />
+
+
+
 
 ###### Author: Diya Treesa Mathews
 
